@@ -3417,6 +3417,9 @@ function getDeviceCapabilities() {
         },
         "device.display.setOnOffTimer": {
           supported: timerSupported
+        },
+        "device.firmware.update": {
+          supported: false
         }
       }
     };
@@ -3440,6 +3443,9 @@ function getDeviceCapabilities() {
         supported: false
       },
       "device.display.setOnOffTimer": {
+        supported: false
+      },
+      "device.firmware.update": {
         supported: false
       }
     }
